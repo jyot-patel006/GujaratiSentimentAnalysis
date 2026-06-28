@@ -1,0 +1,7 @@
+,Pred: anger,Pred: disgust,Pred: fear,Pred: happy,Pred: sad,Pred: surprise
+True: anger,165,0,0,0,0,1
+True: disgust,1,165,0,0,0,0
+True: fear,0,0,167,0,0,0
+True: happy,0,0,0,167,0,0
+True: sad,0,0,0,1,166,0
+True: surprise,0,1,0,1,0,165
